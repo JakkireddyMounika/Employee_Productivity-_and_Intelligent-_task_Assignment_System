@@ -1,0 +1,101 @@
+Employee_ID,Name,Department,Role,Experience_Years,Skills,Tasks_Assigned,Tasks_Completed,Avg_Task_Time_Hours,Hours_Worked,Attendance_%,Efficiency,Productivity_Score,Workload,Availability_Ratio,Employee_Status,Password
+E001,Manoj,Marketing,Specialist,3,"Data Analysis, Python, ML",23,16,1.33,165,90,0.1,69.57,30.59,0.19,Available,manoj123
+E002,Meena,Marketing,Specialist,8,"Python, Data Analysis, Java",28,23,2.37,160,97,0.14,82.14,66.36,0.41,Available,meena123
+E003,Divya,HR,Recruiter,5,"ML, Python, Communication",38,22,3.59,173,95,0.13,57.89,136.42,0.79,Busy,divya123
+E004,Sneha,Marketing,Specialist,7,"Leadership, Communication, Excel",48,39,2.5,142,86,0.27,81.25,120.0,0.85,Busy,sneha123
+E005,Meena,Marketing,Specialist,5,"Leadership, Excel, Python",24,24,2.95,180,96,0.13,100.0,70.8,0.39,Available,meena123
+E006,Kiran,Marketing,Specialist,1,"Leadership, Excel, Java",25,15,1.3,150,99,0.1,60.0,32.5,0.22,Available,kiran123
+E007,Latha,Sales,Executive,1,"SQL, Excel, Java",23,22,4.95,180,90,0.12,95.65,113.85,0.63,Available,latha123
+E008,Priya,Finance,Accountant,1,"ML, Python, Data Analysis",50,31,4.03,164,86,0.19,62.0,201.5,1.23,Overloaded,priya123
+E009,Sneha,Finance,Analyst,3,"ML, Communication, Python",38,38,3.28,131,93,0.29,100.0,124.64,0.95,Busy,sneha123
+E010,Ajay,Sales,Executive,6,"Python, Data Analysis, ML",42,16,2.62,174,92,0.09,38.1,110.04,0.63,Available,ajay123
+E011,Priya,HR,Recruiter,8,"ML, SQL, Leadership",21,15,2.64,178,88,0.08,71.43,55.44,0.31,Available,priya123
+E012,Ravi,Finance,Accountant,7,"ML, Java, Leadership",33,31,1.65,146,89,0.21,93.94,54.45,0.37,Available,ravi123
+E013,Arjun,HR,Recruiter,3,"Python, Data Analysis, SQL",46,39,3.26,124,86,0.31,84.78,149.96,1.21,Overloaded,arjun123
+E014,Sneha,Finance,Accountant,2,"ML, Data Analysis, Communication",32,26,1.52,143,90,0.18,81.25,48.64,0.34,Available,sneha123
+E015,Kiran,HR,Recruiter,1,"Java, Communication, Python",26,25,4.79,172,89,0.15,96.15,124.54,0.72,Busy,kiran123
+E016,Arjun,IT,Developer,4,"Excel, SQL, Python",45,18,1.89,161,89,0.11,40.0,85.05,0.53,Available,arjun123
+E017,Ajay,Sales,Executive,4,"Java, Python, Leadership",35,21,4.57,135,99,0.16,60.0,159.95,1.18,Overloaded,ajay123
+E018,Ravi,Sales,Executive,2,"Python, ML, Data Analysis",45,37,1.99,130,86,0.28,82.22,89.55,0.69,Available,ravi123
+E019,Priya,Marketing,Specialist,3,"Java, Leadership, ML",25,18,1.54,142,88,0.13,72.0,38.5,0.27,Available,priya123
+E020,Ajay,HR,Recruiter,2,"Excel, SQL, Communication",39,35,3.68,127,89,0.28,89.74,143.52,1.13,Overloaded,ajay123
+E021,Latha,HR,Recruiter,2,"Communication, Leadership, Excel",46,33,4.75,168,94,0.2,71.74,218.5,1.3,Overloaded,latha123
+E022,Meena,Finance,Analyst,1,"SQL, Python, Java",36,35,3.19,138,95,0.25,97.22,114.84,0.83,Busy,meena123
+E023,Ajay,Marketing,Specialist,4,"ML, Python, SQL",37,21,4.9,141,90,0.15,56.76,181.3,1.29,Overloaded,ajay123
+E024,Sneha,Sales,Executive,8,"Excel, Python, Java",28,21,2.98,134,95,0.16,75.0,83.44,0.62,Available,sneha123
+E025,Priya,Sales,Executive,5,"ML, Java, SQL",42,18,2.49,121,99,0.15,42.86,104.58,0.86,Busy,priya123
+E026,Divya,Finance,Analyst,3,"Java, Leadership, ML",40,22,3.44,134,86,0.16,55.0,137.6,1.03,Overloaded,divya123
+E027,Ajay,IT,Tester,8,"Leadership, Communication, Data Analysis",26,17,5.0,162,97,0.1,65.38,130.0,0.8,Busy,ajay123
+E028,Arjun,IT,Tester,5,"Excel, Java, SQL",33,19,1.49,124,93,0.15,57.58,49.17,0.4,Available,arjun123
+E029,Latha,Finance,Analyst,4,"SQL, Data Analysis, Python",49,39,3.51,179,88,0.22,79.59,171.99,0.96,Busy,latha123
+E030,Ravi,Marketing,Specialist,5,"Leadership, Python, ML",46,28,1.11,138,85,0.2,60.87,51.06,0.37,Available,ravi123
+E031,Latha,HR,Recruiter,1,"ML, Communication, Excel",44,40,3.91,173,92,0.23,90.91,172.04,0.99,Busy,latha123
+E032,Kiran,IT,Tester,6,"Data Analysis, Python, Java",33,30,2.59,180,100,0.17,90.91,85.47,0.47,Available,kiran123
+E033,Meena,HR,Recruiter,1,"SQL, Communication, Excel",46,39,4.09,169,92,0.23,84.78,188.14,1.11,Overloaded,meena123
+E034,Ajay,Sales,Executive,3,"Python, SQL, Data Analysis",48,34,2.61,120,89,0.28,70.83,125.28,1.04,Overloaded,ajay123
+E035,Arjun,Marketing,Specialist,1,"Data Analysis, Communication, ML",33,28,4.64,151,91,0.19,84.85,153.12,1.01,Overloaded,arjun123
+E036,Ravi,Marketing,Specialist,7,"Data Analysis, SQL, Java",46,17,1.9,174,89,0.1,36.96,87.4,0.5,Available,ravi123
+E037,Priya,Marketing,Specialist,2,"SQL, Excel, Leadership",50,45,3.97,125,98,0.36,90.0,198.5,1.59,Overloaded,priya123
+E038,Priya,Marketing,Specialist,4,"Python, SQL, ML",43,26,3.07,151,99,0.17,60.47,132.01,0.87,Busy,priya123
+E039,Ajay,Sales,Executive,8,"Leadership, ML, SQL",31,19,3.69,174,89,0.11,61.29,114.39,0.66,Available,ajay123
+E040,Manoj,Sales,Executive,4,"Data Analysis, Excel, SQL",34,24,1.73,150,93,0.16,70.59,58.82,0.39,Available,manoj123
+E041,Meena,Marketing,Specialist,3,"Excel, Java, Python",31,20,1.67,157,85,0.13,64.52,51.77,0.33,Available,meena123
+E042,Manoj,IT,Tester,3,"Leadership, Excel, Python",22,22,3.4,136,87,0.16,100.0,74.8,0.55,Available,manoj123
+E043,Arjun,Marketing,Specialist,3,"Data Analysis, Excel, Communication",26,21,3.18,131,92,0.16,80.77,82.68,0.63,Available,arjun123
+E044,Kiran,Sales,Executive,3,"Communication, Python, Data Analysis",46,21,3.6,142,92,0.15,45.65,165.6,1.17,Overloaded,kiran123
+E045,Ajay,IT,Developer,5,"ML, Leadership, Java",27,22,3.18,153,88,0.14,81.48,85.86,0.56,Available,ajay123
+E046,Sneha,Sales,Executive,6,"Leadership, Data Analysis, ML",46,19,4.15,157,97,0.12,41.3,190.9,1.22,Overloaded,sneha123
+E047,Latha,Marketing,Specialist,3,"SQL, Leadership, Communication",38,20,1.72,131,96,0.15,52.63,65.36,0.5,Available,latha123
+E048,Priya,IT,Developer,3,"Communication, Java, Python",37,25,2.77,139,99,0.18,67.57,102.49,0.74,Busy,priya123
+E049,Ajay,Sales,Executive,4,"Excel, Python, Leadership",33,21,3.77,124,89,0.17,63.64,124.41,1.0,Busy,ajay123
+E050,Meena,HR,Manager,7,"Leadership, Communication, Java",32,25,2.86,153,96,0.16,78.12,91.52,0.6,Available,meena123
+E051,Divya,IT,Tester,8,"Excel, Data Analysis, Java",36,30,1.56,138,86,0.22,83.33,56.16,0.41,Available,divya123
+E052,Priya,IT,Tester,6,"ML, SQL, Excel",47,29,1.59,151,86,0.19,61.7,74.73,0.49,Available,priya123
+E053,Kiran,Marketing,Specialist,7,"Communication, Data Analysis, Leadership",43,34,2.83,178,98,0.19,79.07,121.69,0.68,Available,kiran123
+E054,Meena,HR,Manager,7,"Leadership, SQL, Communication",42,18,3.1,145,92,0.12,42.86,130.2,0.9,Busy,meena123
+E055,Meena,Sales,Executive,7,"Excel, Communication, SQL",40,37,1.21,137,90,0.27,92.5,48.4,0.35,Available,meena123
+E056,Priya,IT,Developer,5,"Communication, ML, SQL",41,39,3.54,161,99,0.24,95.12,145.14,0.9,Busy,priya123
+E057,Meena,IT,Developer,7,"Excel, SQL, Communication",42,16,4.26,154,92,0.1,38.1,178.92,1.16,Overloaded,meena123
+E058,Ajay,HR,Manager,6,"Leadership, Excel, Data Analysis",30,27,3.0,139,92,0.19,90.0,90.0,0.65,Available,ajay123
+E059,Ajay,Marketing,Specialist,8,"Leadership, ML, SQL",39,17,2.72,135,85,0.13,43.59,106.08,0.79,Busy,ajay123
+E060,Divya,HR,Manager,1,"Python, SQL, Communication",30,16,3.32,148,93,0.11,53.33,99.6,0.67,Available,divya123
+E061,Ajay,Sales,Executive,7,"Data Analysis, ML, Leadership",36,20,3.15,166,88,0.12,55.56,113.4,0.68,Available,ajay123
+E062,Ravi,Sales,Executive,2,"Excel, ML, Communication",50,34,3.73,150,95,0.23,68.0,186.5,1.24,Overloaded,ravi123
+E063,Ravi,IT,Tester,5,"Excel, Data Analysis, ML",40,29,3.26,174,88,0.17,72.5,130.4,0.75,Busy,ravi123
+E064,Divya,HR,Manager,5,"SQL, Communication, Python",24,15,2.2,140,88,0.11,62.5,52.8,0.38,Available,divya123
+E065,Manoj,Sales,Executive,2,"Data Analysis, SQL, Java",47,29,3.27,174,96,0.17,61.7,153.69,0.88,Busy,manoj123
+E066,Ajay,Marketing,Specialist,4,"Leadership, SQL, Data Analysis",31,18,4.94,164,93,0.11,58.06,153.14,0.93,Busy,ajay123
+E067,Arjun,Sales,Executive,3,"ML, Data Analysis, Python",39,28,1.41,137,96,0.2,71.79,54.99,0.4,Available,arjun123
+E068,Meena,HR,Recruiter,2,"Leadership, Data Analysis, SQL",34,24,2.39,175,98,0.14,70.59,81.26,0.46,Available,meena123
+E069,Latha,HR,Recruiter,4,"Excel, Communication, Python",38,29,4.72,132,96,0.22,76.32,179.36,1.36,Overloaded,latha123
+E070,Meena,Marketing,Specialist,4,"Python, ML, SQL",30,16,4.07,133,97,0.12,53.33,122.1,0.92,Busy,meena123
+E071,Priya,Sales,Executive,4,"Java, Data Analysis, Communication",47,16,4.65,159,93,0.1,34.04,218.55,1.37,Overloaded,priya123
+E072,Sneha,HR,Manager,7,"Python, ML, Leadership",25,20,2.58,176,85,0.11,80.0,64.5,0.37,Available,sneha123
+E073,Divya,HR,Recruiter,8,"Excel, Communication, ML",47,16,1.17,168,96,0.1,34.04,54.99,0.33,Available,divya123
+E074,Latha,IT,Tester,7,"Communication, Data Analysis, Python",42,39,3.64,151,99,0.26,92.86,152.88,1.01,Overloaded,latha123
+E075,Kiran,Marketing,Specialist,3,"Python, SQL, Excel",38,23,4.65,128,94,0.18,60.53,176.7,1.38,Overloaded,kiran123
+E076,Priya,IT,Developer,6,"Data Analysis, Python, ML",20,15,3.48,129,94,0.12,75.0,69.6,0.54,Available,priya123
+E077,Priya,Finance,Accountant,3,"ML, Python, Communication",27,17,4.22,178,86,0.1,62.96,113.94,0.64,Available,priya123
+E078,Meena,HR,Recruiter,2,"Python, Leadership, Java",26,19,2.46,164,96,0.12,73.08,63.96,0.39,Available,meena123
+E079,Kiran,Marketing,Specialist,7,"Python, Leadership, ML",37,32,3.09,160,89,0.2,86.49,114.33,0.71,Busy,kiran123
+E080,Manoj,Marketing,Specialist,2,"SQL, Leadership, Java",33,16,3.31,137,99,0.12,48.48,109.23,0.8,Busy,manoj123
+E081,Priya,Sales,Executive,4,"Data Analysis, Communication, Java",30,17,4.36,153,100,0.11,56.67,130.8,0.85,Busy,priya123
+E082,Kiran,Finance,Analyst,4,"Communication, Leadership, Excel",33,26,3.26,120,91,0.22,78.79,107.58,0.9,Busy,kiran123
+E083,Kiran,Sales,Executive,4,"Data Analysis, Leadership, SQL",22,16,2.67,129,95,0.12,72.73,58.74,0.46,Available,kiran123
+E084,Arjun,IT,Developer,3,"Communication, ML, Leadership",49,23,4.78,136,93,0.17,46.94,234.22,1.72,Overloaded,arjun123
+E085,Sneha,IT,Data Analyst,7,"Python, SQL, Excel",24,22,4.64,155,87,0.14,91.67,111.36,0.72,Busy,sneha123
+E086,Ajay,Finance,Accountant,7,"SQL, Communication, Java",37,18,3.4,151,87,0.12,48.65,125.8,0.83,Busy,ajay123
+E087,Sneha,HR,Manager,2,"SQL, Excel, Communication",29,16,4.95,151,95,0.11,55.17,143.55,0.95,Busy,sneha123
+E088,Latha,Sales,Executive,6,"Data Analysis, Python, SQL",47,18,3.66,131,92,0.14,38.3,172.02,1.31,Overloaded,latha123
+E089,Divya,IT,Data Analyst,5,"Java, SQL, ML",37,32,4.2,172,95,0.19,86.49,155.4,0.9,Busy,divya123
+E090,Arjun,IT,Developer,3,"Java, Excel, Data Analysis",43,21,3.07,129,87,0.16,48.84,132.01,1.02,Overloaded,arjun123
+E091,Latha,IT,Data Analyst,7,"Data Analysis, Excel, ML",45,21,2.07,135,85,0.16,46.67,93.15,0.69,Available,latha123
+E092,Sneha,IT,Developer,6,"Excel, Java, SQL",43,32,1.15,174,91,0.18,74.42,49.45,0.28,Available,sneha123
+E093,Ajay,Finance,Accountant,1,"Communication, Java, Python",41,28,3.05,134,99,0.21,68.29,125.05,0.93,Busy,ajay123
+E094,Meena,Marketing,Specialist,7,"SQL, Leadership, Java",37,31,3.35,120,88,0.26,83.78,123.95,1.03,Overloaded,meena123
+E095,Kiran,Finance,Accountant,8,"Java, Data Analysis, SQL",23,23,3.38,145,97,0.16,100.0,77.74,0.54,Available,kiran123
+E096,Divya,HR,Manager,4,"ML, Communication, Java",42,28,3.43,177,99,0.16,66.67,144.06,0.81,Busy,divya123
+E097,Sneha,Marketing,Specialist,2,"SQL, Communication, ML",41,17,4.59,124,99,0.14,41.46,188.19,1.52,Overloaded,sneha123
+E098,Manoj,HR,Recruiter,4,"Communication, ML, Python",22,18,4.16,132,99,0.14,81.82,91.52,0.69,Available,manoj123
+E099,Arjun,Marketing,Specialist,5,"Java, Python, Data Analysis",41,26,4.19,134,85,0.19,63.41,171.79,1.28,Overloaded,arjun123
+E100,Divya,Marketing,Specialist,8,"SQL, ML, Excel",36,23,4.18,120,87,0.19,63.89,150.48,1.25,Overloaded,divya123
